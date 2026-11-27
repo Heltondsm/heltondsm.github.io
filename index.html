@@ -12,6 +12,9 @@
 <meta property="og:url" content="https://heltondsm.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://heltondsm.github.io/">
+<link rel="alternate" hreflang="fr" href="https://heltondsm.github.io/">
+<link rel="alternate" hreflang="en" href="https://heltondsm.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://heltondsm.github.io/">
 <link rel="icon" type="image/png" href="img/icone.png">
 <link rel="apple-touch-icon" href="img/icone.png">
 <meta name="author" content="Helton Dos Santos Moreira">
@@ -340,6 +343,20 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
   footer.contact{padding-bottom:90px}
   .flux .duo .fleche+.fleche{display:none}
 }
+
+/* ---------- langue et réservation (27/11/2026) ---------- */
+.droite{display:flex;align-items:center;gap:14px}
+.langue{display:inline-flex;border:1.5px solid rgba(255,255,255,.4);border-radius:30px;padding:3px;font-size:13px;font-weight:600}
+.langue a,.langue span{padding:5px 10px;border-radius:30px;text-decoration:none;color:rgba(255,255,255,.8);line-height:1}
+.langue span{background:#fff;color:var(--marine)}
+.langue a:hover{color:#fff}
+.rdv{display:flex;align-items:center;gap:18px;background:rgba(255,255,255,.07);border:1.5px solid var(--bleu-ciel);border-radius:18px;padding:18px 22px;margin:0 0 22px;max-width:620px;text-decoration:none;color:#fff;transition:transform .25s var(--ease),background .25s}
+.rdv:hover{transform:translateY(-3px);background:rgba(143,182,230,.14)}
+.rdv svg{flex:none;width:30px;height:30px;color:var(--bleu-ciel)}
+.rdv b{display:block;font-family:var(--titre);font-size:19px;font-weight:600}
+.rdv small{display:block;color:#C6D3E8;font-size:14.5px;margin-top:2px}
+.rdv .fleche-rdv{margin-left:auto;font-size:22px;color:var(--bleu-ciel)}
+@media (max-width:560px){.langue{font-size:12px}nav .btn{display:none}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Helton Dos Santos Moreira", "jobTitle": "Data Analyst", "address": {"@type": "PostalAddress", "addressRegion": "Île-de-France", "addressCountry": "FR"}, "email": "mailto:heltonmail8@gmail.com", "url": "https://github.com/Heltondsm", "sameAs": ["https://www.linkedin.com/in/helton-dsm-data", "https://github.com/Heltondsm"], "knowsAbout": ["Analyse de données", "Power BI", "DAX", "Power Query", "SQL", "Python", "Pandas", "Excel", "KPI", "Reporting", "Tableaux de bord", "Data visualisation", "Modélisation des données", "Qualité des données", "Statistiques", "Séries temporelles", "Clustering", "ACP", "Machine learning non supervisé", "Documentation", "Cloud", "Restitution", "dbt", "Aide à la décision", "Dataiku", "PostgreSQL", "IA agentique", "Claude Code", "Automatisation"], "hasCredential": [{"@type": "EducationalOccupationalCredential", "name": "Dataiku Advanced Designer", "url": "https://verify.skilljar.com/c/o7rjekahawpj"}, {"@type": "EducationalOccupationalCredential", "name": "Dataiku Core Designer", "url": "https://verify.skilljar.com/c/nokssj7tigr5"}]}</script>
 </head>
@@ -355,7 +372,8 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
     <li><a href="#certifications">Certifications</a></li>
     <li><a href="#competences">Compétences</a></li>
   </ul>
-  <a class="btn blanc" href="cv/CV_Helton_Dos_Santos_Moreira_Data_Analyst.pdf" download>Mon CV</a>
+  <div class="droite"><div class="langue" role="group" aria-label="Langue"><span aria-current="page">FR</span><a href="en/" hreflang="en" lang="en" title="English version">EN</a></div>
+  <a class="btn blanc" href="cv/CV_Helton_Dos_Santos_Moreira_Data_Analyst.pdf" download>Mon CV</a></div>
 </div><div class="progression" id="progression"></div></nav>
 
 <header class="heros">
@@ -680,7 +698,8 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
       <div class="rond"><img src="img/helton.jpg" alt=""></div>
       <div>
         <h2>Parlons de votre besoin</h2>
-        <p>Vous cherchez un Data Analyst qui comprend le métier avant d'ouvrir un notebook ? Écrivez-moi, je réponds vite.</p>
+        <p>Vous cherchez un Data Analyst qui comprend le métier avant d'ouvrir un notebook ? Réservez un créneau ou écrivez-moi, je réponds vite.</p>
+        <a class="rdv" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0dz3X88xutc4cun99HVbCw4D6WurJu15IYNNRNZlL0M0j3ryNJ-EGNAUHPGDllf1liP4FtGJxp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><span><b>Réserver un échange de 15 min</b><small>En visio, sur les créneaux libres de mon agenda</small></span><span class="fleche-rdv">↗</span></a>
         <div class="boutons">
           <a class="btn blanc" href="mailto:heltonmail8@gmail.com">heltonmail8@gmail.com</a>
           <a class="btn contour" href="https://www.linkedin.com/in/helton-dsm-data">LinkedIn</a>
