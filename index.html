@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Helton Dos Santos Moreira · Data Analyst Power BI, SQL, Python, Data Quality · Île-de-France</title>
-<meta name="description" content="Data Analyst en Île-de-France depuis 4 ans : j'aide les équipes métier et la direction à piloter leur performance avec des tableaux de bord Power BI, du reporting et des KPI (SQL, Python, Excel), en expliquant les chiffres avec pédagogie.">
+<meta name="description" content="Data Analyst depuis 4 ans : tableaux de bord et reporting Power BI pour piloter la performance, qualité des données (Dataiku, SQL) et automatisation avec l'IA. Ouvert aux opportunités à Paris et dans toute la France.">
 <meta property="og:title" content="Helton Dos Santos Moreira · Data Analyst">
-<meta property="og:description" content="Data Analyst depuis 4 ans, j'aide les équipes métier et la direction à piloter leur performance avec des tableaux de bord, du reporting et des KPI. Venu de la vente, autonome et rigoureux, j'explique les chiffres avec pédagogie.">
+<meta property="og:description" content="Data Analyst depuis 4 ans, je construis tableaux de bord et reporting pour piloter la performance, je fiabilise les données à la source et j'automatise avec l'IA. Rigoureux, bon en communication, je pars des besoins métier.">
 <meta property="og:type" content="profile">
 <meta property="og:image" content="https://heltondsm.github.io/img/apercu-portfolio-v3.jpg">
 <meta property="og:url" content="https://heltondsm.github.io/">
@@ -244,6 +244,7 @@ h2{font-family:var(--titre);font-size:clamp(32px,4vw,48px);line-height:1.1;margi
 
 /* contact */
 .contact{margin-top:110px;background:var(--marine);color:#fff;padding:90px 0 40px;position:relative;overflow:hidden}
+.contact{overflow:hidden}
 .contact .halo.c{width:460px;height:460px;background:#2A5A94;right:-120px;top:-160px;opacity:.5;animation:flotte 18s ease-in-out infinite}
 .contact .page{position:relative}
 .contact .grille{display:grid;grid-template-columns:auto 1fr;gap:44px;align-items:center}
@@ -380,10 +381,10 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
   <div class="halo a"></div><div class="halo b"></div><div class="grille-fond"></div>
   <div class="page">
     <div class="gauche">
-      <span class="ouvert apparait" style="animation-delay:.1s"><i></i>Ouvert aux opportunités · Île-de-France</span>
+      <span class="ouvert apparait" style="animation-delay:.1s"><i></i>Ouvert aux opportunités · Paris et toute la France</span>
       <h1><span class="mot"><span style="animation-delay:.15s">Helton</span></span> <span class="mot"><span style="animation-delay:.25s">Dos</span></span> <span class="mot"><span style="animation-delay:.35s">Santos</span></span> <span class="mot"><span style="animation-delay:.45s">Moreira</span></span></h1>
       <p class="metier apparait" style="animation-delay:.6s">Data Analyst · <span class="tourne" id="tourne">Power BI</span></p>
-      <p class="profil apparait" style="animation-delay:.75s">Data Analyst depuis 4 ans, j'aide les équipes métier et la direction à piloter leur performance avec des tableaux de bord, du reporting et des KPI. Venu de la vente, autonome et rigoureux, j'explique les chiffres avec pédagogie.</p>
+      <p class="profil apparait" style="animation-delay:.75s">Data Analyst depuis 4 ans, je construis tableaux de bord et reporting pour piloter la performance, je fiabilise les données à la source et j'automatise avec l'IA. Rigoureux, bon en communication, je pars des besoins métier.</p>
       <div class="boutons apparait" style="animation-delay:.9s">
         <a class="btn marine" href="#projets">Voir mes projets</a>
         <a class="btn contour" href="cv/CV_Helton_Dos_Santos_Moreira_Data_Analyst.pdf" download>Télécharger mon CV</a>
@@ -461,8 +462,44 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
     </div>
     <div class="resultat">
       <span class="etiquette">RÉSULTATS</span>
-      <p><b>Le DAF anticipe sa trésorerie à 90&nbsp;jours à 4,8&nbsp;% près</b> (vérifié sur 5 dates passées) et <b>repère chaque matin 263&nbsp;K€ de créances à risque</b> chez 38 clients en procédure collective, grâce à une chaîne Airflow, dbt et BigQuery recalculée chaque nuit et un tableau de bord Power BI de 7 pages. <b>Un assistant IA lui répond en quelques secondes</b>, fiable à 48 réponses justes sur 48 aux tests.</p>
+      <p><b>Le DAF anticipe sa trésorerie à 90&nbsp;jours à 4,8&nbsp;% près</b> (vérifié sur 5 dates passées) et <b>repère chaque matin 264&nbsp;K€ de créances à risque</b> chez 38 clients en procédure collective, grâce à une chaîne Airflow, dbt et BigQuery recalculée chaque nuit et un tableau de bord Power BI de 7 pages. <b>Un assistant IA lui répond en quelques secondes</b>, fiable à 48 réponses justes sur 48 aux tests.</p>
       <div class="liens"><div class="outils"><span>Airflow</span><span>dbt</span><span>BigQuery</span><span>Power BI</span><span>IA (Gemini)</span></div><a class="lien" href="https://github.com/Heltondsm/pilotage-financier-pme">Voir le projet <span>→</span></a></div>
+    </div>
+  </article>
+<article class="etude vedette rv" id="ia">
+    <div class="haut">
+      <div>
+        <span class="badge">PROJET IA</span><span class="tag">IA AGENTIQUE · AUTOMATISATION · POSTGRESQL</span>
+        <h3>CRM data et agents IA : centraliser opportunités, contacts et échanges</h3>
+        <p class="etape-titre">Contexte et enjeu</p>
+        <p class="question">Plus de 120 entreprises et contacts à suivre, des dizaines d'opportunités par jour sur plusieurs sites, des échanges sur LinkedIn et par mail : sans outil, l'information se disperse. Ce projet prolonge un premier pipeline de collecte par API (1&nbsp;135 entreprises via France Travail et INSEE Sirene).</p>
+        <p class="etape-titre">Démarche</p>
+        <ul class="points">
+          <li>Une base <b>PostgreSQL</b> unique, alimentée par l'<b>API LinkedIn</b>, Gmail et des sites publics</li>
+          <li>Ce qui est prévisible en <b>code Python</b> planifié (GitHub Actions) : collecte, rapprochement des données, alertes</li>
+          <li><b>9 agents IA</b> planifiés, chacun avec un rôle, des règles écrites et un journal : l'IA seulement là où il faut <b>comprendre du texte</b></li>
+          <li>Une application de pilotage : pipeline, <b>carte des entreprises</b>, recherche globale et indicateurs de la semaine</li>
+        </ul>
+      </div>
+      <div class="visuel">
+        <div class="flux" role="img" aria-label="Schéma : le code planifié et les agents IA alimentent une base PostgreSQL, lue dans une application de pilotage, puis je décide">
+          <div class="duo">
+            <div class="etage"><b>Code planifié</b><span>Python et GitHub Actions. Lit l'API LinkedIn et l'annuaire des entreprises, rapproche les données, envoie les alertes</span></div>
+            <div class="etage ia"><b>9 agents IA (Claude)</b><span>Lisent les mails et les sites publics, notent les opportunités, trient les mails, préparent les relances</span></div>
+          </div>
+          <div class="duo"><div class="fleche">↓</div><div class="fleche">↓</div></div>
+          <div class="etage"><b>Base PostgreSQL</b><span>Tout arrive ici : entreprises, contacts, opportunités, messages et historique de chaque action</span></div>
+          <div class="fleche">↓</div>
+          <div class="etage"><b>Application de pilotage</b><span>Pipeline, carte des entreprises, recherche globale, indicateurs de la semaine</span></div>
+          <div class="fleche">↓</div>
+          <div class="etage moi"><b>Moi</b><span>J'analyse, je décide et j'écris. Je mesure ce qui marche chaque semaine</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="resultat">
+      <span class="etiquette">RÉSULTATS</span>
+      <p><b>Plus aucune saisie manuelle</b> : plus de 120 entreprises suivies dans une base PostgreSQL, chaque échange rattaché tout seul à sa fiche, et <b>les opportunités du jour classées chaque matin</b> par 9 agents IA. Le tout testé automatiquement à chaque modification (CI/CD).</p>
+      <div class="liens"><div class="outils"><span>Claude Code</span><span>Python</span><span>PostgreSQL</span><span>GitHub Actions</span><span>API REST</span></div><a class="lien" href="https://github.com/Heltondsm/crm-data-agents-ia">Voir le projet <span>→</span></a></div>
     </div>
   </article>
 <article class="etude rv">
@@ -530,42 +567,6 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
       <span class="etiquette">RÉSULTATS</span>
       <p><b>20&nbsp;982&nbsp;€ de stock retrouvés</b> (61 références absentes du site, à remettre en vente) et <b>une vente à perte révélée</b> (marge à -549&nbsp;%), en rapprochant en Python 3 sources sans clé commune ; les 419 références qui font 80&nbsp;% du chiffre d'affaires sont isolées pour un suivi prioritaire.</p>
       <div class="liens"><div class="outils"><span>Python</span><span>Pandas</span><span>Qualité des données</span></div><a class="lien" href="https://github.com/Heltondsm/python-audit-donnees-catalogue">Voir le projet <span>→</span></a></div>
-    </div>
-  </article>
-<article class="etude vedette rv" id="ia">
-    <div class="haut">
-      <div>
-        <span class="badge">PROJET IA</span><span class="tag">IA AGENTIQUE · AUTOMATISATION · POSTGRESQL</span>
-        <h3>CRM data et agents IA : centraliser opportunités, contacts et échanges</h3>
-        <p class="etape-titre">Contexte et enjeu</p>
-        <p class="question">Plus de 120 entreprises et contacts à suivre, des dizaines d'opportunités par jour sur plusieurs sites, des échanges sur LinkedIn et par mail : sans outil, l'information se disperse. Ce projet prolonge un premier pipeline de collecte par API (1&nbsp;135 entreprises via France Travail et INSEE Sirene).</p>
-        <p class="etape-titre">Démarche</p>
-        <ul class="points">
-          <li>Une base <b>PostgreSQL</b> unique, alimentée par l'<b>API LinkedIn</b>, Gmail et des sites publics</li>
-          <li>Ce qui est prévisible en <b>code Python</b> planifié (GitHub Actions) : collecte, rapprochement des données, alertes</li>
-          <li><b>9 agents IA</b> planifiés, chacun avec un rôle, des règles écrites et un journal : l'IA seulement là où il faut <b>comprendre du texte</b></li>
-          <li>Une application de pilotage : pipeline, <b>carte des entreprises</b>, recherche globale et indicateurs de la semaine</li>
-        </ul>
-      </div>
-      <div class="visuel">
-        <div class="flux" role="img" aria-label="Schéma : le code planifié et les agents IA alimentent une base PostgreSQL, lue dans une application de pilotage, puis je décide">
-          <div class="duo">
-            <div class="etage"><b>Code planifié</b><span>Python et GitHub Actions. Lit l'API LinkedIn et l'annuaire des entreprises, rapproche les données, envoie les alertes</span></div>
-            <div class="etage ia"><b>9 agents IA (Claude)</b><span>Lisent les mails et les sites publics, notent les opportunités, trient les mails, préparent les relances</span></div>
-          </div>
-          <div class="duo"><div class="fleche">↓</div><div class="fleche">↓</div></div>
-          <div class="etage"><b>Base PostgreSQL</b><span>Tout arrive ici : entreprises, contacts, opportunités, messages et historique de chaque action</span></div>
-          <div class="fleche">↓</div>
-          <div class="etage"><b>Application de pilotage</b><span>Pipeline, carte des entreprises, recherche globale, indicateurs de la semaine</span></div>
-          <div class="fleche">↓</div>
-          <div class="etage moi"><b>Moi</b><span>J'analyse, je décide et j'écris. Je mesure ce qui marche chaque semaine</span></div>
-        </div>
-      </div>
-    </div>
-    <div class="resultat">
-      <span class="etiquette">RÉSULTATS</span>
-      <p><b>Plus aucune saisie manuelle</b> : plus de 120 entreprises suivies dans une base PostgreSQL, chaque échange rattaché tout seul à sa fiche, et <b>les opportunités du jour classées chaque matin</b> par 9 agents IA. Le tout testé automatiquement à chaque modification (CI/CD).</p>
-      <div class="liens"><div class="outils"><span>Claude Code</span><span>Python</span><span>PostgreSQL</span><span>GitHub Actions</span><span>API REST</span></div><a class="lien" href="https://github.com/Heltondsm/crm-data-agents-ia">Voir le projet <span>→</span></a></div>
     </div>
   </article>
 <article class="etude rv">
@@ -651,25 +652,27 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
 
 <section id="parcours">
   <p class="surtitre rv">Expérience</p>
-  <h2 class="rv">Analyser les ventes, je le fais depuis 4 ans</h2>
-  <p class="intro rv">Je viens de la vente : je sais ce qu'une équipe attend d'un chiffre, et je construis les tableaux de bord qui l'aident à décider.</p>
+  <h2 class="rv">Construire la BI et fiabiliser les données, depuis 4 ans</h2>
+  <p class="intro rv">Je viens de la vente : je sais ce qu'une équipe attend d'un chiffre, et je construis les tableaux de bord qui l'aident à décider, sur des données fiables.</p>
   <div class="parcours" id="frise"><div class="trait"></div>
-    <div class="poste rv"><div><div class="date">01/2022 · 09/2026</div><div class="lieu">Activité indépendante, 10 marques e-commerce en vente directe (D2C)</div></div><div><h3>Data Analyst e-commerce et marketing</h3><ul>
-<li><b>Pilotage :</b> arbitrages budgétaires passés d'<b>hebdomadaires à quotidiens</b> grâce à un <b>tableau de bord Power BI</b> (SQL)</li>
-<li><b>Acquisition :</b> <b>coût d'acquisition −9&nbsp;%</b> en réallouant chaque jour le budget Meta Ads selon le <b>ROAS</b></li>
-<li><b>Conversion :</b> <b>+19&nbsp;% de ventes à trafic égal</b> (taux de 1,6 à 1,9&nbsp;%) grâce à 8 <b>tests A/B</b> analysés en Python</li>
-<li><b>Segmentation client :</b> généré <b>11&nbsp;% du chiffre d'affaires</b> par des relances Klaviyo ciblées en <b>segmentation RFM</b></li>
+    <div class="poste rv"><div><div class="date">01/2022 · 09/2026</div><div class="lieu">Indépendant · e-commerce</div></div><div><h3>Data Analyst BI</h3><ul>
+<li><b>Cadrage :</b> mené le <b>recueil des besoins</b> de la direction et traduit ses attentes en <b>15 KPI</b> et en <b>spécifications</b></li>
+<li><b>Mise en place de la BI :</b> donné une vision unique des ventes en centralisant <b>5 sources</b> (<b>SQL, Power BI</b>)</li>
+<li><b>Qualité des données :</b> fiabilisé le reporting en corrigeant commandes en double, prix faux et stocks négatifs (<b>SQL</b>)</li>
+<li><b>Automatisation :</b> libéré <b>3 h de reporting</b> par semaine en automatisant l'actualisation des données (<b>Python</b>)</li>
+<li><b>Acquisition :</b> réduit le <b>coût d'acquisition de 9&nbsp;%</b> en réallouant le budget vers les canaux les plus rentables</li>
+<li><b>Analyse produit :</b> gagné <b>2 points de marge brute</b> en orientant le choix des produits et fournisseurs par les marges</li>
+<li><b>Conversion :</b> augmenté les ventes de <b>19&nbsp;% à trafic égal</b> en levant 3 freins au paiement (livraison, compte, étapes)</li>
+<li><b>IA :</b> fait gagner <b>1 h d'analyse</b> par semaine à la direction grâce à une synthèse des KPI rédigée par <b>agent IA</b> (<b>LLM</b>)</li>
+<li><b>Aide à la décision :</b> fait appliquer <b>7 recommandations sur 10</b> grâce à un point mensuel chiffré avec la direction</li>
 </ul></div></div>
-    <div class="poste rv d1"><div><div class="date">09/2022 · 07/2024</div><div class="lieu">HUBSIDE, retail, 4 points de vente en Île-de-France</div></div><div><h3>Directeur adjoint et Data Analyst</h3><ul>
-<li><b>Double rôle :</b> management d'une équipe de 8 vendeurs et analyse des ventes des 4 points de vente pour la direction</li>
-<li><b>Reporting :</b> remplacé le suivi manuel par un <b>tableau de bord de 12 KPI</b> (SQL), lu chaque semaine par les directeurs</li>
-<li><b>Qualité des données :</b> mis en place un <b>rapprochement</b> CRM / encaissements qui ramène les écarts <b>sous 1&nbsp;%</b></li>
-<li><b>Aide à la décision :</b> <b>+2 points de taux de transformation</b> grâce à mes recommandations de planning selon l'affluence</li>
-<li><b>Pilotage commercial :</b> <b>panier moyen +6&nbsp;%</b> en fixant les objectifs de l'équipe à partir de ses indicateurs</li>
-</ul></div></div>
-    <div class="poste rv d2"><div><div class="date">06/2019 · 09/2022</div><div class="lieu">BRICOMAN, GROUPE ADEO</div></div><div><h3>Consultant technique principal, vente B2B</h3><ul>
-<li>Développé les <b>ventes B2B</b> aux artisans du BTP en préparant leurs chantiers en amont (besoins, matériaux)</li>
-<li>Suivi l'activité d'un portefeuille de clients professionnels à partir des <b>données de ventes</b></li>
+    <div class="poste rv d1"><div><div class="date">09/2022 · 07/2024</div><div class="lieu">HUBSIDE · Retail</div></div><div><h3>Directeur adjoint et Data Analyst</h3><ul>
+<li><b>Qualité des données :</b> ramené les écarts CRM / caisse <b>sous 1&nbsp;%</b> (doublons, oublis de saisie, ventes mal attribuées)</li>
+<li><b>Reporting :</b> remplacé <b>2 h de suivi manuel</b> par semaine par <b>12 KPI</b> dans <b>Power BI</b>, partagés avec le secteur</li>
+<li><b>Performance commerciale :</b> gagné <b>4 points</b> de taux d'équipement en assurance en ciblant les écarts par vendeur</li>
+<li><b>Stocks :</b> ramené les ruptures des modèles les plus vendus de <b>8 à 3 par mois</b> grâce à l'<b>analyse des ventes</b></li>
+<li><b>Aide à la décision :</b> gagné <b>2 points</b> de transformation en renforçant les équipes aux pics d'affluence (samedi, soir)</li>
+<li><b>Management :</b> augmenté le panier moyen de <b>6&nbsp;%</b> en fixant les objectifs des <b>8 vendeurs</b> à partir de leurs indicateurs</li>
 </ul></div></div>
   </div>
 </section>
@@ -706,7 +709,7 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
     <div class="bloc rv d1"><h3>Analyse</h3><div class="puces"><span>SQL</span><span>Python</span><span>Pandas</span><span>Excel</span><span>Google Analytics 4</span></div></div>
     <div class="bloc rv d2"><h3>Statistiques et machine learning</h3><div class="puces"><span>scikit-learn</span><span>Régression logistique</span><span>KNN</span><span>Random forest</span><span>Clustering (k-means, CAH)</span><span>ACP</span><span>Tests d'hypothèses</span><span>SARIMA</span><span>Prophet</span></div></div>
     <div class="bloc rv d3"><h3>Données et cloud</h3><div class="puces"><span>BigQuery (Google Cloud)</span><span>Airflow</span><span>dbt</span><span>Snowflake (cloud)</span><span>DuckDB</span><span>PostgreSQL</span><span>Git</span></div></div>
-    <div class="bloc rv"><h3>Méthodes</h3><div class="puces"><span>KPI et reporting</span><span>Modélisation des données</span><span>Documentation</span><span>Restitution à un public non technique</span><span>Suivi budgétaire</span><span>Data storytelling</span><span>Aide à la décision</span></div></div>
+    <div class="bloc rv"><h3>Méthodes</h3><div class="puces"><span>Recueil des besoins</span><span>Spécifications</span><span>KPI et reporting</span><span>Modélisation des données</span><span>Documentation</span><span>Restitution à un public non technique</span><span>Suivi budgétaire</span><span>Data storytelling</span><span>Aide à la décision</span></div></div>
     <div class="bloc rv d1"><h3>IA et automatisation</h3><div class="puces"><span>Claude Code</span><span>Agents IA</span><span>API REST</span><span>GitHub Actions</span></div></div>
     <div class="bloc rv d2"><h3>Qualité des données</h3><div class="puces"><span>Dataiku (Core et Advanced Designer)</span><span>Règles de qualité</span><span>Référentiels</span><span>Remédiation</span><span>Rapprochement de sources</span><span>Dictionnaire de données</span></div></div>
     <div class="bloc rv d2"><h3>Langues</h3><div class="puces"><span>Français</span><span>Anglais B2</span><span>Créole cap-verdien</span></div></div>
@@ -732,7 +735,7 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
         </div>
       </div>
     </div>
-    <div class="pied"><span>© 2026 Helton Dos Santos Moreira</span><span>Data Analyst · Île-de-France</span></div>
+    <div class="pied"><span>© 2026 Helton Dos Santos Moreira</span><span>Data Analyst · Paris et toute la France</span></div>
   </div>
 </footer>
 
