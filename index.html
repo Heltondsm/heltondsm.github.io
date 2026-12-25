@@ -422,14 +422,24 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
           <li><b>12 règles de qualité</b> en 5 dimensions (exhaustivité, exactitude, cohérence, unicité, fraîcheur), documentées dans un dictionnaire, avec un contrôle bloquant</li>
           <li>Un rapprochement avec l'annuaire <b>SIRENE</b> et un <b>Fuzzy join</b> pour proposer le bon SIREN à chaque client mal identifié</li>
           <li>Un croisement avec le <b>BODACC</b> : date limite de déclaration, exposition nette, watchlist par règles explicables</li>
-          <li>Une <b>mesure de la détection</b> sur des erreurs cachées, et un tableau de bord de pilotage du risque dans <b>Dataiku</b></li>
+          <li>Une <b>mesure de la détection</b> sur des erreurs cachées, un contrôle des chiffres clés en <b>SQL</b>, et <b>4 tableaux de bord Dataiku</b> : risque, référentiel, recouvrement, contrôle</li>
         </ul>
       </div>
-      <div class="visuel"><svg viewBox="0 0 420 262" role="img" aria-label="Part de l'encours surveillable : 93,8 % avant la remédiation, 99,0 % après. 100 créances à déclarer, 1,06 M€ d'exposition" style="width:100%;height:auto;background:#fff;border-radius:14px;font-family:var(--ui)"><text x="24" y="34" font-size="12" fill="#5E6A7E">Part de l'encours surveillable</text><text x="24" y="78" font-size="12.5" fill="#16192A">Avant</text><rect x="90" y="64" width="246" height="20" rx="5" fill="#9DBCE3"/><text x="344" y="79" font-size="12.5" fill="#16192A" font-weight="600">93,8 %</text><text x="24" y="122" font-size="12.5" fill="#16192A" font-weight="600">Après</text><rect x="90" y="108" width="260" height="20" rx="5" fill="#376DAE"/><text x="358" y="123" font-size="12.5" fill="#16192A" font-weight="600">99,0 %</text><line x1="24" y1="152" x2="396" y2="152" stroke="#E3E8F0"/><text x="24" y="190" font-size="26" fill="#376DAE" font-weight="700">100</text><text x="24" y="212" font-size="11.5" fill="#5E6A7E">créances à déclarer</text><text x="160" y="190" font-size="26" fill="#376DAE" font-weight="700">1,06 M€</text><text x="160" y="212" font-size="11.5" fill="#5E6A7E">d'exposition nette</text><text x="300" y="190" font-size="26" fill="#376DAE" font-weight="700">91,5 %</text><text x="300" y="212" font-size="11.5" fill="#5E6A7E">erreurs retrouvées</text></svg></div>
+      <figure class="galerie visuel" style="margin:0">
+        <div class="ecran">
+          <img loading="lazy" decoding="async" class="actif" src="img/dk-pilotage.jpg" alt="Tableau de bord Dataiku du responsable risque : 5 chiffres clés de la semaine" data-legende="Risque : les 5 chiffres de la semaine">
+          <img loading="lazy" decoding="async" src="img/dk-flow.jpg" alt="Le Flow Dataiku complet, découpé en 8 zones" data-legende="La chaîne : 24 recettes en 8 zones">
+          <img loading="lazy" decoding="async" src="img/dk-qualite.jpg" alt="Encours surveillable avant et après remédiation, erreurs classées par encours" data-legende="Qualité : de 93,8 % à 99 % d'encours surveillable">
+          <img loading="lazy" decoding="async" src="img/dk-recouvrement.jpg" alt="Exposition nette par statut du délai de déclaration" data-legende="Recouvrement : 1,06 M€ encore dans les délais">
+          <img loading="lazy" decoding="async" src="img/dk-watchlist.jpg" alt="Clients sous surveillance par signal d'alerte" data-legende="Watchlist : 279 clients à surveiller">
+          <img loading="lazy" decoding="async" src="img/dk-preuve.jpg" alt="Part des erreurs cachées retrouvées, par type d'erreur" data-legende="Preuve : 249 erreurs cachées sur 272 retrouvées">
+        </div>
+        <figcaption class="legende"><span class="texte-legende"></span><span class="points-g"></span></figcaption>
+      </figure>
     </div>
     <div class="resultat">
       <span class="etiquette">RÉSULTATS</span>
-      <p><b>99 % de l'encours devient surveillable, contre 93,8 %</b>, en proposant un SIREN corrigé pour 94 des 115 clients mal identifiés, et <b>100 créances à déclarer avant la date limite</b> ressortent à chaque passage, pour 1,06 M€ d'exposition nette. Sur les 180 clients en procédure, 8 n'auraient jamais été vus sans la remédiation. La chaîne retrouve <b>249 erreurs cachées sur 272</b>, avec une seule fausse alerte sur 1 516 clients propres.</p>
+      <p><b>99 % de l'encours devient surveillable, contre 93,8 %</b>, une fois validés les SIREN proposés pour 94 des 115 clients mal identifiés, et <b>100 créances à déclarer avant la date limite</b> ressortent à chaque passage, pour 1,06 M€ d'exposition nette. Sur les 180 clients en procédure, 8 n'auraient jamais été vus sans la remédiation. La chaîne retrouve <b>249 erreurs cachées sur 272</b>, avec une seule fausse alerte sur 1 516 clients propres.</p>
       <div class="liens"><div class="outils"><span>Dataiku</span><span>Python</span><span>SQL</span><span>SIRENE</span><span>BODACC</span></div><a class="lien" href="https://github.com/Heltondsm/dataiku-data-quality-referentiel-tiers">Voir le projet <span>→</span></a></div>
     </div>
   </article>

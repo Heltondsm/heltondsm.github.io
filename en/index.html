@@ -423,14 +423,24 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
           <li><b>12 data quality rules</b> across 5 dimensions (completeness, accuracy, consistency, uniqueness, freshness), documented in a rule dictionary, with a blocking check</li>
           <li>Matching against the French company register (<b>SIRENE</b>) and a <b>fuzzy join</b> to suggest the right company ID for each misidentified customer</li>
           <li>Cross-checking with the official insolvency notices (<b>BODACC</b>): claim deadline, net exposure, rule-based watchlist</li>
-          <li><b>Measured detection</b> against hidden errors, and a risk monitoring dashboard in <b>Dataiku</b></li>
+          <li><b>Measured detection</b> against hidden errors, key figures cross-checked in <b>SQL</b>, and <b>4 Dataiku dashboards</b>: risk, master data, recovery, control</li>
         </ul>
       </div>
-      <div class="visuel"><svg viewBox="0 0 420 262" role="img" aria-label="Share of outstanding amount that can be monitored: 93.8% before remediation, 99.0% after. 100 claims to file, €1.06M net exposure" style="width:100%;height:auto;background:#fff;border-radius:14px;font-family:var(--ui)"><text x="24" y="34" font-size="12" fill="#5E6A7E">Share of outstanding amount that can be monitored</text><text x="24" y="78" font-size="12.5" fill="#16192A">Before</text><rect x="90" y="64" width="246" height="20" rx="5" fill="#9DBCE3"/><text x="344" y="79" font-size="12.5" fill="#16192A" font-weight="600">93.8%</text><text x="24" y="122" font-size="12.5" fill="#16192A" font-weight="600">After</text><rect x="90" y="108" width="260" height="20" rx="5" fill="#376DAE"/><text x="358" y="123" font-size="12.5" fill="#16192A" font-weight="600">99.0%</text><line x1="24" y1="152" x2="396" y2="152" stroke="#E3E8F0"/><text x="24" y="190" font-size="26" fill="#376DAE" font-weight="700">100</text><text x="24" y="212" font-size="11.5" fill="#5E6A7E">claims to file</text><text x="160" y="190" font-size="26" fill="#376DAE" font-weight="700">€1.06M</text><text x="160" y="212" font-size="11.5" fill="#5E6A7E">net exposure</text><text x="300" y="190" font-size="26" fill="#376DAE" font-weight="700">91.5%</text><text x="300" y="212" font-size="11.5" fill="#5E6A7E">errors caught</text></svg></div>
+      <figure class="galerie visuel" style="margin:0">
+        <div class="ecran">
+          <img loading="lazy" decoding="async" class="actif" src="../img/dk-pilotage.jpg" alt="Dataiku dashboard for the risk manager: 5 key figures of the week" data-legende="Risk: the 5 key figures of the week">
+          <img loading="lazy" decoding="async" src="../img/dk-flow.jpg" alt="The full Dataiku Flow, split into 8 zones" data-legende="The pipeline: 24 recipes in 8 zones">
+          <img loading="lazy" decoding="async" src="../img/dk-qualite.jpg" alt="Outstanding amount that can be monitored before and after remediation" data-legende="Quality: from 93.8% to 99% that can be monitored">
+          <img loading="lazy" decoding="async" src="../img/dk-recouvrement.jpg" alt="Net exposure by claim deadline status" data-legende="Recovery: €1.06M still within the deadline">
+          <img loading="lazy" decoding="async" src="../img/dk-watchlist.jpg" alt="Customers under watch by warning signal" data-legende="Watchlist: 279 customers to monitor">
+          <img loading="lazy" decoding="async" src="../img/dk-preuve.jpg" alt="Share of hidden errors caught, by error type" data-legende="Proof: 249 of 272 hidden errors caught">
+        </div>
+        <figcaption class="legende"><span class="texte-legende"></span><span class="points-g"></span></figcaption>
+      </figure>
     </div>
     <div class="resultat">
       <span class="etiquette">RESULTS</span>
-      <p><b>99% of the outstanding amount can now be monitored, up from 93.8%</b>, by proposing a corrected company ID for 94 of the 115 misidentified customers, and <b>100 claims to file before the deadline</b> come up at each run, for €1.06M of net exposure. Out of 180 customers in insolvency proceedings, 8 would never have been seen without the remediation. The pipeline catches <b>249 of 272 hidden errors</b>, with a single false alert out of 1,516 clean customers.</p>
+      <p><b>99% of the outstanding amount can be monitored, up from 93.8%</b>, once the company IDs proposed for 94 of the 115 misidentified customers are validated, and <b>100 claims to file before the deadline</b> come up at each run, for €1.06M of net exposure. Out of 180 customers in insolvency proceedings, 8 would never have been seen without the remediation. The pipeline catches <b>249 of 272 hidden errors</b>, with a single false alert out of 1,516 clean customers.</p>
       <div class="liens"><div class="outils"><span>Dataiku</span><span>Python</span><span>SQL</span><span>SIRENE</span><span>BODACC</span></div><a class="lien" href="https://github.com/Heltondsm/dataiku-data-quality-referentiel-tiers">See the project <span>→</span></a></div>
     </div>
   </article>
