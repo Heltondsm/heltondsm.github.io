@@ -358,6 +358,43 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
 .rdv small{display:block;color:#C6D3E8;font-size:14.5px;margin-top:2px}
 .rdv .fleche-rdv{margin-left:auto;font-size:22px;color:var(--bleu-ciel)}
 @media (max-width:560px){.langue{font-size:12px}nav .btn{display:none}}
+
+/* ---------- chiffres clés, agrandissement, mise en page ---------- */
+.colonne{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-content:start}
+.colonne>*,.cle{min-width:0}
+.cles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cles.trois{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cle{background:var(--fond);border-radius:14px;padding:18px 18px 16px}
+.cle b{display:block;font-family:var(--titre);font-weight:600;font-size:30px;line-height:1.1;letter-spacing:-.02em;color:var(--bleu);white-space:nowrap;margin-bottom:5px}
+.cle span{display:block;font-size:14.2px;line-height:1.4;color:var(--gris)}
+.etude.vedette .cle{background:#1F2B47}.etude.vedette .cle b{color:#fff}.etude.vedette .cle span{color:#C3D1E6}
+.ecran[role=button]{cursor:zoom-in}
+.ecran .loupe{position:absolute;right:10px;bottom:10px;z-index:2;background:rgba(22,25,42,.82);color:#fff;font-size:16px;font-weight:600;line-height:1;padding:7px 9px;border-radius:8px;opacity:.9;pointer-events:none}
+.ecran[role=button]:focus-visible{outline:3px solid var(--bleu-ciel);outline-offset:3px}
+#zoom{border:none;padding:0;margin:auto;background:transparent;width:min(1500px,96vw);max-width:96vw;max-height:96vh;color:#fff;overflow:visible}
+#zoom::backdrop{background:rgba(12,14,26,.92)}
+#zoom img{display:block;margin:0 auto;max-width:100%;max-height:82vh;border-radius:12px;background:#fff}
+#zoom .bas{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:14px;font-size:15px}
+#zoom .bas p{margin:0;min-width:0;text-align:center}
+#zoom button{border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;font:600 16px/1 var(--ui);min-width:44px;height:44px;border-radius:10px;cursor:pointer;padding:0 14px}
+#zoom button:hover{background:rgba(255,255,255,.22)}
+.certif{display:inline-flex;align-items:center;gap:9px;margin-top:20px;color:#F1F5FB;font-size:15px;font-weight:600;text-decoration:none}
+.certif:hover{text-decoration:underline;text-underline-offset:3px}
+.certif i{width:20px;height:20px;border-radius:50%;background:#fff;color:var(--bleu);font-style:normal;font-size:12px;display:grid;place-items:center;flex-shrink:0}
+@media (min-width:981px){
+  .petits.trois .petit:last-child:nth-child(3n+1){grid-column:1/-1;flex-direction:row}
+  .petits.trois .petit:last-child:nth-child(3n+1) .vignette{width:32.2%;flex-shrink:0;border-bottom:none;border-right:1px solid var(--ligne)}
+  .petits.trois .petit:last-child:nth-child(3n+1) .corps{justify-content:center;padding:26px 34px}
+  .petits.trois .petit:last-child:nth-child(3n+1) p{flex:none;max-width:620px;font-size:15.8px}
+  .petits.trois .petit:last-child:nth-child(3n+1) h3{font-size:21px}
+  .competences{display:block;columns:4;column-gap:16px}
+  .competences .bloc{break-inside:avoid;margin-bottom:16px}
+}
+@media (max-width:980px){
+  .petits.trois{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:4px 20px 16px;gap:14px}
+  .petits.trois .petit{flex:0 0 min(82%,340px);scroll-snap-align:center;opacity:1;transform:none}
+}
+@media (max-width:560px){#zoom .bas{flex-wrap:wrap;gap:10px}#zoom .bas p{flex:0 0 100%;order:-1}.cles.trois{grid-template-columns:repeat(2,minmax(0,1fr))}.cles.trois .cle:last-child{grid-column:1/-1}.cle{padding:14px}.cle b{font-size:22px}.cle span{font-size:13.5px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Helton Dos Santos Moreira", "jobTitle": "Data Analyst", "address": {"@type": "PostalAddress", "addressRegion": "Île-de-France", "addressCountry": "FR"}, "email": "mailto:heltonmail8@gmail.com", "url": "https://github.com/Heltondsm", "sameAs": ["https://www.linkedin.com/in/helton-dsm-data", "https://github.com/Heltondsm"], "knowsAbout": ["Analyse de données", "Power BI", "DAX", "Power Query", "SQL", "Python", "Pandas", "Excel", "KPI", "Reporting", "Tableaux de bord", "Data visualisation", "Modélisation des données", "Qualité des données", "Statistiques", "Séries temporelles", "Clustering", "ACP", "Machine learning", "Data Quality", "Référentiel tiers", "Risque de crédit", "Documentation", "Cloud", "Restitution", "dbt", "Aide à la décision", "Dataiku", "PostgreSQL", "IA agentique", "Claude Code", "Automatisation"], "hasCredential": [{"@type": "EducationalOccupationalCredential", "name": "Dataiku Advanced Designer", "url": "https://verify.skilljar.com/c/o7rjekahawpj"}, {"@type": "EducationalOccupationalCredential", "name": "Dataiku Core Designer", "url": "https://verify.skilljar.com/c/nokssj7tigr5"}]}</script>
 </head>
@@ -389,6 +426,7 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
         <a class="btn marine" href="#projets">Voir mes projets</a>
         <a class="btn contour" href="cv/CV_Helton_Dos_Santos_Moreira_Data_Analyst.pdf" download>Télécharger mon CV</a>
       </div>
+      <a class="certif apparait" style="animation-delay:1s" href="#certifications"><i aria-hidden="true">✓</i>Certifié Dataiku Core Designer et Advanced Designer</a>
     </div>
     <div class="photo apparait" style="animation-delay:.3s">
       <div class="aura"></div><img src="img/helton-detoure.webp" alt="Photo de Helton Dos Santos Moreira, en blazer marine et chemise blanche">
@@ -425,7 +463,7 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
           <li>Une <b>mesure de la détection</b> sur des erreurs cachées, un contrôle des chiffres clés en <b>SQL</b>, et <b>4 tableaux de bord Dataiku</b> : risque, référentiel, recouvrement, contrôle</li>
         </ul>
       </div>
-      <figure class="galerie visuel" style="margin:0">
+      <div class="colonne visuel"><figure class="galerie" style="margin:0">
         <div class="ecran">
           <img loading="lazy" decoding="async" class="actif" src="img/dk-qualite.jpg" alt="Encours surveillable avant et après remédiation, erreurs classées par encours" data-legende="Qualité : de 93,8 % à 99 % d'encours surveillable">
           <img loading="lazy" decoding="async" src="img/dk-flow.jpg" alt="Le Flow Dataiku complet, découpé en 8 zones" data-legende="La chaîne : 24 recettes en 8 zones">
@@ -436,7 +474,7 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
           <img loading="lazy" decoding="async" src="img/dk-pilotage.jpg?v=2" alt="Tableau de bord Dataiku du responsable risque : 5 chiffres clés de la semaine" data-legende="Risque : les 5 chiffres de la semaine">
         </div>
         <figcaption class="legende"><span class="texte-legende"></span><span class="points-g"></span></figcaption>
-      </figure>
+      </figure><div class="cles"><div class="cle"><b>93,8&nbsp;→&nbsp;99&nbsp;%</b><span>d'encours surveillable</span></div><div class="cle"><b>1,06&nbsp;M€</b><span>exposés sur 100 créances encore dans les délais</span></div><div class="cle"><b>94&nbsp;sur&nbsp;115</b><span>clients mal identifiés avec un SIREN proposé</span></div><div class="cle"><b>249&nbsp;sur&nbsp;272</b><span>erreurs cachées retrouvées</span></div></div></div>
     </div>
     <div class="resultat">
       <span class="etiquette">RÉSULTATS</span>
@@ -459,7 +497,7 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
           <li>Un <b>assistant IA</b> (Gemini) qui répond au DAF en français en écrivant lui-même la requête SQL, encadré par un dictionnaire métier et des garde-fous, <b>testé 48 fois sans erreur</b></li>
         </ul>
       </div>
-      <figure class="galerie visuel" style="margin:0">
+      <div class="colonne visuel"><figure class="galerie" style="margin:0">
         <div class="ecran">
           <img loading="lazy" decoding="async" class="actif" src="img/pme-tresorerie.jpg" alt="Trésorerie : solde réel, prévision à 90 jours et semaines à risque" data-legende="Trésorerie : la prévision à 90 jours">
           <img loading="lazy" decoding="async" src="img/pme-alertes.jpg" alt="Les clients à surveiller et l'action à mener" data-legende="Alertes : 38 clients en procédure">
@@ -469,7 +507,7 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
           <img loading="lazy" decoding="async" src="img/pme-chaine.jpg" alt="Sources, nettoyage et chaîne de données Airflow, BigQuery, dbt" data-legende="La chaîne : Airflow, BigQuery, dbt">
         </div>
         <figcaption class="legende"><span class="texte-legende"></span><span class="points-g"></span></figcaption>
-      </figure>
+      </figure><div class="cles"><div class="cle"><b>4,5&nbsp;%</b><span>d'écart moyen sur la trésorerie à 90 jours</span></div><div class="cle"><b>263&nbsp;K€</b><span>dus par 38 clients en procédure collective</span></div><div class="cle"><b>6,8&nbsp;M</b><span>de bilans publics pour se comparer au secteur</span></div><div class="cle"><b>48&nbsp;sur&nbsp;48</b><span>réponses justes de l'assistant IA aux tests</span></div></div></div>
     </div>
     <div class="resultat">
       <span class="etiquette">RÉSULTATS</span>
@@ -527,7 +565,7 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
           <li>Un <b>modèle de données</b> de 7 tables, <b>25 mesures DAX</b> et une documentation intégrée au rapport : page de recommandations chiffrées et guide d'utilisation</li>
         </ul>
       </div>
-      <figure class="galerie visuel" style="margin:0">
+      <div class="colonne visuel"><figure class="galerie" style="margin:0">
         <div class="ecran">
           <img loading="lazy" decoding="async" class="actif" src="img/p7-vue-globale.jpg" alt="Vue globale : carte des pays en alerte et indicateurs clés" data-legende="Vue globale : les pays en alerte">
           <img loading="lazy" decoding="async" src="img/p7-budget.jpg" alt="Budget prévu contre dépensé par pays et écart par phase" data-legende="Budget : la phase D à +401,3 %">
@@ -536,7 +574,7 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
           <img loading="lazy" decoding="async" src="img/p7-accueil.jpg" alt="Page d'accueil et navigation du rapport" data-legende="Accueil et navigation">
         </div>
         <figcaption class="legende"><span class="texte-legende"></span><span class="points-g"></span></figcaption>
-      </figure>
+      </figure><div class="cles trois"><div class="cle"><b>104</b><span>projets suivis dans 52 pays</span></div><div class="cle"><b>32</b><span>en alerte, dont 19 dans une seule région</span></div><div class="cle"><b>25</b><span>mesures DAX et 3 niveaux de droits</span></div></div></div>
     </div>
     <div class="resultat">
       <span class="etiquette">RÉSULTATS</span>
@@ -580,63 +618,6 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
       <div class="liens"><div class="outils"><span>Python</span><span>Pandas</span><span>Qualité des données</span></div><a class="lien" href="https://github.com/Heltondsm/python-audit-donnees-catalogue">Voir le projet <span>→</span></a></div>
     </div>
   </article>
-<article class="etude rv">
-    <div class="haut">
-      <div>
-        <span class="tag">SQL · DBT · CLOUD · QUALITÉ DES DONNÉES</span>
-        <h3>Pipeline SQL sous dbt : profil des apprenants et représentativité territoriale</h3>
-        <p class="etape-titre">Contexte et enjeu</p>
-        <p class="question">Une plateforme de formation en ligne veut connaître le profil de ses apprenants en data sur quatre ans, et le comparer à la population française pour orienter ses actions d'inclusion.</p>
-        <p class="etape-titre">Démarche</p>
-        <ul class="points">
-          <li>Un pipeline <b>dbt</b> en SQL : couche de préparation, tables d'analyse documentées, contrôle de qualité de la source au résultat</li>
-          <li>Un croisement avec la <b>population INSEE</b> sur trois clés (âge, genre, région) : taux pour 10 000 habitants</li>
-          <li><b>26 tests automatisés</b>, conçu sur <b>Snowflake</b> (entrepôt de données cloud) et reproductible en local avec DuckDB en une commande</li>
-        </ul>
-      </div>
-      <div class="tableau-sql visuel">
-        <div class="ecran noir lignage"><img loading="lazy" decoding="async" src="img/dbt-lignage.jpg" alt="Graphe du pipeline dbt : deux sources préparées, agrégées puis croisées avec l'INSEE"></div>
-        <p class="graph-titre">Apprenants sur 4 ans pour 10 000 habitants, par région</p>
-        <div class="barres"><div class="barre-l"><span class="nom">Île-de-France</span><span class="piste"><i style="--w:100.0%" class="fort"></i></span><b>1,85</b></div><div class="barre-l"><span class="nom">Centre-Val de Loire</span><span class="piste"><i style="--w:60.5%"></i></span><b>1,12</b></div><div class="barre-l"><span class="nom">Bourgogne-Franche-Comté</span><span class="piste"><i style="--w:59.5%"></i></span><b>1,10</b></div><div class="barre-l"><span class="nom">Provence-Alpes-Côte d'Azur</span><span class="piste"><i style="--w:48.1%"></i></span><b>0,89</b></div><div class="barre-l"><span class="nom">Normandie</span><span class="piste"><i style="--w:47.6%"></i></span><b>0,88</b></div><div class="barre-l repere"><span class="nom">Reste de la France</span><span class="piste"><i style="--w:44.3%" class="gris"></i></span><b>0,82</b></div></div>
-      </div>
-    </div>
-    <div class="resultat">
-      <span class="etiquette">RÉSULTATS</span>
-      <p><b>La plateforme sait où porter ses actions d'inclusion</b> : l'Île-de-France est 2,3 fois mieux représentée que le reste de la France et les femmes restent à un tiers des inscrits, mesuré sur 4&nbsp;647 inscriptions par un pipeline dbt contrôlé par 26 tests. Trois leviers : bourses et témoignages pour les femmes, relais locaux en région, présence sur les campus.</p>
-      <div class="liens"><div class="outils"><span>SQL</span><span>dbt</span><span>Snowflake</span><span>Tests</span></div><a class="lien" href="https://github.com/Heltondsm/dbt-demographics-pipeline">Voir le projet <span>→</span></a></div>
-    </div>
-  </article>
-<article class="etude rv">
-    <div class="haut">
-      <div>
-        <span class="tag">PYTHON · STATISTIQUES · PRÉVISION</span>
-        <h3>Analyse d'un catalogue musical et optimisation du calendrier de sortie</h3>
-        <p class="etape-titre">Contexte et enjeu</p>
-        <p class="question">Un distributeur musical gère 114 000 morceaux. Il doit décider quels genres soutenir et à quel moment sortir un titre pour maximiser sa présence dans les classements.</p>
-        <p class="etape-titre">Démarche</p>
-        <ul class="points">
-          <li>Un catalogue de 114 000 morceaux nettoyé et décrit, <b>99,6 % des données conservées</b></li>
-          <li>Des <b>tests statistiques</b> adaptés à chaque question, avec la taille de l'effet</li>
-          <li>L'analyse de <b>9,8 millions de lignes de classements</b> et une prévision Prophet à six mois, validée sur 90 jours</li>
-        </ul>
-      </div>
-      <figure class="galerie visuel" style="margin:0">
-        <div class="ecran">
-          <img loading="lazy" decoding="async" class="actif" src="img/st-rythmes2.jpg" alt="Présence de la Pop par jour, par mois et par année" data-legende="Saisonnalité : le vendredi en retrait, décembre en tête">
-          <img loading="lazy" decoding="async" src="img/st-genres.jpg" alt="Popularité par genre" data-legende="27 % de l'écart de popularité s'explique par le genre">
-          <img loading="lazy" decoding="async" src="img/st-leviers.jpg" alt="Quatre recommandations pour le distributeur" data-legende="Quatre recommandations opérationnelles">
-          <img loading="lazy" decoding="async" src="img/st-radar.jpg" alt="Profil sonore de cinq genres" data-legende="Profil sonore de cinq genres">
-          <img loading="lazy" decoding="async" src="img/st-nettoyage.jpg" alt="Étapes du nettoyage du catalogue" data-legende="Un nettoyage tracé étape par étape">
-        </div>
-        <figcaption class="legende"><span class="texte-legende"></span><span class="points-g"></span></figcaption>
-      </figure>
-    </div>
-    <div class="resultat">
-      <span class="etiquette">RÉSULTATS</span>
-      <p><b>Le distributeur cale ses sorties sur les meilleures périodes</b> : la Pop occupe 86,7 places par jour du Top 200 en décembre contre 76,9 en septembre, et le vendredi est à éviter, mesuré sur 9,8 millions de lignes de classements avec des tests statistiques et Prophet.</p>
-      <div class="liens"><div class="outils"><span>Python</span><span>SciPy</span><span>Prophet</span></div><a class="lien" href="https://github.com/Heltondsm/analyse-streaming-musical">Voir le projet <span>→</span></a></div>
-    </div>
-  </article>
 </section>
 
 <section>
@@ -644,20 +625,15 @@ h2,.etude h3,.carte h3,.poste h3,.pipe h3,.petit h3,.bloc h3{letter-spacing:-.01
   <h2 class="rv">Un secteur différent, la même exigence</h2>
   <p class="intro rv">Chaque projet part d'une question concrète posée par une organisation.</p>
   <div class="petits trois">
-    <a class="petit rv" href="https://github.com/Heltondsm/python-detection-faux-billets"><div class="vignette svg"><svg viewBox="0 0 420 262" role="img" aria-label="Vrais billets bloqués à tort, sur 300 billets testés : Régression logistique 0, KNN 1, Random forest 2, k-means 2. 98 faux détectés sur 100 avec chaque méthode"><text x="20" y="24" font-size="11" fill="#5E6A7E">Vrais billets bloqués à tort, sur 300 billets testés</text><text x="20" y="57" font-size="12" fill="#16192A" font-weight="600">Régression logistique</text><rect x="170" y="44" width="8" height="18" rx="4" fill="#376DAE"/><text x="184" y="57" font-size="11.5" fill="#16192A" font-weight="600">0</text><text x="20" y="101" font-size="12" fill="#16192A">KNN</text><rect x="170" y="88" width="88" height="18" rx="4" fill="#9DBCE3"/><text x="264" y="101" font-size="11.5" fill="#16192A" font-weight="600">1</text><text x="20" y="145" font-size="12" fill="#16192A">Random forest</text><rect x="170" y="132" width="168" height="18" rx="4" fill="#9DBCE3"/><text x="344" y="145" font-size="11.5" fill="#16192A" font-weight="600">2</text><text x="20" y="189" font-size="12" fill="#16192A">k-means</text><rect x="170" y="176" width="168" height="18" rx="4" fill="#9DBCE3"/><text x="344" y="189" font-size="11.5" fill="#16192A" font-weight="600">2</text><text x="20" y="242" font-size="11.5" fill="#16192A" font-weight="600">98 faux détectés sur 100 avec chaque méthode</text></svg></div><div class="corps"><span class="tag">PYTHON · MACHINE LEARNING · QUALITÉ DES DONNÉES</span><h3>Détecter les faux billets à partir de leurs dimensions</h3><p>Fiabilisé 1 500 billets (37 valeurs manquantes estimées, valeurs extrêmes gardées car ce sont surtout des faux), puis comparé 4 modèles : la régression logistique détecte 98 faux sur 100 sans bloquer aucun vrai billet.</p><span class="fl">Voir sur GitHub →</span></div></a>
-    <a class="petit rv d1" href="https://github.com/Heltondsm/powerbi-aide-decision-eau-potable"><div class="vignette"><img loading="lazy" decoding="async" src="img/p10-region.jpg" alt="Tableau de bord Power BI : pays prioritaires par domaine d'intervention"></div><div class="corps"><span class="tag">POWER BI · AIDE À LA DÉCISION</span><h3>Cibler les investissements d'une ONG de l'eau</h3><p>Permis à une ONG de choisir un pays par domaine d'intervention, grâce à un tableau de bord Power BI avec un paramètre de risque politique.</p><span class="fl">Voir sur GitHub →</span></div></a>
-    <a class="petit rv d2" href="https://github.com/Heltondsm/python-etude-marche-clustering-pays"><div class="vignette svg"><svg viewBox="0 0 420 262" role="img" aria-label="Volaille importée en 2023 : Royaume-Uni 978, Pays-Bas 901, Allemagne 777 milliers de tonnes, les 3 marchés prioritaires"><text x="20" y="22" font-size="11" fill="#5E6A7E">Volaille importée en 2023 (milliers de tonnes)</text><text x="20" y="52" font-size="12" fill="#16192A">Royaume-Uni</text><rect x="150" y="40" width="220.0" height="16" rx="4" fill="#376DAE"/><text x="376.0" y="52" font-size="11.5" fill="#16192A" font-weight="600">978</text><text x="20" y="88" font-size="12" fill="#16192A">Pays-Bas</text><rect x="150" y="76" width="202.7" height="16" rx="4" fill="#376DAE"/><text x="358.7" y="88" font-size="11.5" fill="#16192A" font-weight="600">901</text><text x="20" y="124" font-size="12" fill="#16192A">Allemagne</text><rect x="150" y="112" width="174.8" height="16" rx="4" fill="#376DAE"/><text x="330.8" y="124" font-size="11.5" fill="#16192A" font-weight="600">777</text><text x="20" y="160" font-size="12" fill="#16192A">Émirats</text><rect x="150" y="148" width="137.4" height="16" rx="4" fill="#9DBCE3"/><text x="293.4" y="160" font-size="11.5" fill="#16192A" font-weight="600">611</text><text x="20" y="196" font-size="12" fill="#16192A">Hong Kong</text><rect x="150" y="184" width="73.6" height="16" rx="4" fill="#9DBCE3"/><text x="229.6" y="196" font-size="11.5" fill="#16192A" font-weight="600">327</text><text x="20" y="232" font-size="12" fill="#16192A">Belgique</text><rect x="150" y="220" width="64.1" height="16" rx="4" fill="#9DBCE3"/><text x="220.1" y="232" font-size="11.5" fill="#16192A" font-weight="600">285</text></svg></div><div class="corps"><span class="tag">PYTHON · ACP · CLUSTERING</span><h3>Choisir les pays où exporter de la volaille bio</h3><p>Ramené 170 pays à 3 marchés prioritaires, le Royaume&#8209;Uni, les Pays&#8209;Bas et l’Allemagne, par ACP, CAH et k-means, présentés à un comité de direction.</p><span class="fl">Voir sur GitHub →</span></div></a>
-    <a class="petit rv" href="https://github.com/Heltondsm/sql-assurances-habitation"><div class="vignette svg"><svg viewBox="0 0 420 262" role="img" aria-label="Cotisation mensuelle moyenne : 36,40 € à Paris contre 16,10 € hors Paris"><text x="20" y="40" font-size="12" fill="#16192A">Paris</text><rect x="150" y="28" width="220.0" height="16" rx="4" fill="#376DAE"/><text x="376.0" y="40" font-size="11.5" fill="#16192A" font-weight="600">36,40 €</text><text x="20" y="78" font-size="12" fill="#16192A">Hauts-de-Seine</text><rect x="150" y="66" width="158.8" height="16" rx="4" fill="#9DBCE3"/><text x="314.8" y="78" font-size="11.5" fill="#16192A" font-weight="600">26,27 €</text><text x="20" y="116" font-size="12" fill="#16192A">Val-de-Marne</text><rect x="150" y="104" width="119.8" height="16" rx="4" fill="#9DBCE3"/><text x="275.8" y="116" font-size="11.5" fill="#16192A" font-weight="600">19,82 €</text><text x="20" y="154" font-size="12" fill="#16192A">Yvelines</text><rect x="150" y="142" width="114.2" height="16" rx="4" fill="#9DBCE3"/><text x="270.2" y="154" font-size="11.5" fill="#16192A" font-weight="600">18,89 €</text><text x="20" y="192" font-size="12" fill="#16192A">Hors Paris</text><rect x="150" y="180" width="97.3" height="16" rx="4" fill="#9DBCE3"/><text x="253.3" y="192" font-size="11.5" fill="#16192A" font-weight="600">16,10 €</text></svg></div><div class="corps"><span class="tag">SQL · MODÉLISATION</span><h3>Facteurs de tarification en assurance habitation</h3><p>Expliqué une cotisation 2,3 fois plus élevée à Paris pour un logement plus petit, en interrogeant en SQL une base de 30&nbsp;326 contrats.</p><span class="fl">Voir sur GitHub →</span></div></a>
-    <a class="petit rv d1" href="https://github.com/Heltondsm/ecommerce-sales-analysis-sarima"><div class="vignette svg"><svg viewBox="0 0 420 262" role="img" aria-label="Ventes mensuelles de 2015 à 2018, avec une saisonnalité marquée en fin d'année"><line x1="40" x2="405" y1="232" y2="232" stroke="#E2E8F0"/><polyline points="40.0,207.1 47.8,224.1 55.5,135.1 63.3,183.0 71.1,190.5 78.8,171.8 86.6,172.7 94.4,184.4 102.1,88.7 109.9,176.8 117.7,95.3 125.4,112.4 133.2,200.3 141.0,211.0 148.7,175.2 156.5,172.1 164.3,179.4 172.0,190.6 179.8,181.8 187.6,167.4 195.3,121.2 203.1,177.6 210.9,99.9 218.6,101.2 226.4,199.5 234.1,191.7 241.9,142.2 249.7,164.1 257.4,132.6 265.2,162.3 273.0,164.7 280.7,178.4 288.5,110.6 296.3,127.4 304.0,93.2 311.8,64.0 319.6,155.7 327.3,197.0 335.1,128.7 342.9,169.6 350.6,155.1 358.4,147.4 366.2,153.3 373.9,121.7 381.7,80.8 389.5,96.1 397.2,25.0 405.0,86.3" fill="none" stroke="#376DAE" stroke-width="2.4" stroke-linejoin="round"/><g font-size="11" fill="#5E6A7E"><text x="40.0" y="250" text-anchor="middle">2015</text><text x="133.2" y="250" text-anchor="middle">2016</text><text x="226.4" y="250" text-anchor="middle">2017</text><text x="319.6" y="250" text-anchor="middle">2018</text></g><text x="40" y="16" font-size="10.5" fill="#5E6A7E">ventes mensuelles, en dollars</text></svg></div><div class="corps"><span class="tag">PYTHON · SÉRIES TEMPORELLES</span><h3>Prévision des ventes d'un e-commerce</h3><p>Préparé la prévision des ventes sur quatre ans d'historique, avec un modèle SARIMA choisi parmi 64 combinaisons.</p><span class="fl">Voir sur GitHub →</span></div></a>
-    <a class="petit rv d2" href="https://github.com/Heltondsm/etude-sante-publique-fao"><div class="vignette svg"><svg viewBox="0 0 420 262" role="img" aria-label="Nuage de points : plus la nourriture disponible par habitant est faible, plus la sous-nutrition est forte"><g font-size="11" fill="#5E6A7E"><line x1="40" x2="405" y1="232.0" y2="232.0" stroke="#E2E8F0"/><text x="34" y="236.0" text-anchor="end">0 %</text><line x1="40" x2="405" y1="126.0" y2="126.0" stroke="#E2E8F0"/><text x="34" y="130.0" text-anchor="end">25 %</text><line x1="40" x2="405" y1="20.0" y2="20.0" stroke="#E2E8F0"/><text x="34" y="24.0" text-anchor="end">50 %</text><text x="76.5" y="250" text-anchor="middle">2 000</text><text x="222.5" y="250" text-anchor="middle">2 800</text><text x="368.5" y="250" text-anchor="middle">3 600</text></g><circle cx="92.4" cy="109.5" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="262.6" cy="209.1" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="293.3" cy="217.2" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="312.5" cy="218.9" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="163.0" cy="149.3" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="305.5" cy="211.6" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="300.2" cy="217.6" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="159.2" cy="174.8" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="189.5" cy="201.5" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="122.1" cy="167.6" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="135.8" cy="135.8" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="227.6" cy="220.1" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="207.4" cy="152.3" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="162.8" cy="168.4" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="198.6" cy="204.4" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="255.3" cy="218.4" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="258.6" cy="215.9" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="222.5" cy="208.7" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="114.1" cy="115.8" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="230.9" cy="215.0" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="222.0" cy="146.8" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="353.5" cy="211.6" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="181.6" cy="192.1" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="309.2" cy="218.4" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="139.6" cy="194.3" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="136.0" cy="156.5" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="100.0" cy="148.0" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="227.2" cy="170.5" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="189.8" cy="174.3" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="241.1" cy="200.2" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="261.6" cy="202.7" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="152.4" cy="164.2" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="92.7" cy="27.2" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="193.1" cy="173.5" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="159.4" cy="171.8" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="218.1" cy="194.3" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="275.2" cy="211.6" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="175.4" cy="130.2" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="211.9" cy="188.3" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="277.1" cy="197.2" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="113.9" cy="131.5" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="225.6" cy="204.4" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="172.9" cy="70.0" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="269.8" cy="207.0" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="114.1" cy="69.6" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="86.7" cy="57.7" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="243.3" cy="218.4" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="142.9" cy="152.7" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="238.4" cy="209.1" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="332.4" cy="215.5" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="236.2" cy="182.4" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="271.4" cy="203.6" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="169.4" cy="150.2" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="128.0" cy="92.9" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="181.3" cy="173.9" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="106.8" cy="179.0" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="199.1" cy="205.7" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="192.9" cy="159.1" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="204.2" cy="181.5" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="284.6" cy="195.5" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="215.0" cy="220.1" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="156.4" cy="181.5" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="209.9" cy="201.0" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="183.1" cy="195.1" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="203.7" cy="202.3" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="180.2" cy="168.8" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="188.0" cy="207.8" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="93.5" cy="31.9" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="113.7" cy="128.1" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="117.4" cy="83.2" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="159.2" cy="190.9" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="208.8" cy="212.9" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="149.7" cy="118.8" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="248.6" cy="208.7" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="137.6" cy="179.8" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="174.5" cy="199.8" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="96.4" cy="70.9" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="219.8" cy="193.8" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="100.0" cy="95.5" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="158.3" cy="143.8" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="229.1" cy="217.2" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="284.2" cy="217.6" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="192.0" cy="116.7" r="3.6" fill="#376DAE" fill-opacity=".72"/><circle cx="212.3" cy="202.7" r="3.6" fill="#376DAE" fill-opacity=".72"/><text x="40" y="16" font-size="10.5" fill="#5E6A7E">sous-nutrition (%) selon les kcal disponibles par habitant</text></svg></div><div class="corps"><span class="tag">PYTHON · SANTÉ PUBLIQUE</span><h3>Sous-nutrition mondiale : un enjeu de répartition</h3><p>Montré que la faim est un problème de répartition : 528 millions de personnes sous-alimentées alors que la production couvre 94,3&nbsp;% des besoins.</p><span class="fl">Voir sur GitHub →</span></div></a>
-    <a class="petit rv" href="https://github.com/Heltondsm/analyse-ventes-ecommerce"><div class="vignette svg"><svg viewBox="0 0 420 262" role="img" aria-label="Visites mensuelles passées de 20 000 à 550 000, et conversion à 5 % contre 3 % pour le marché">
-<text x="30" y="34" font-size="11" fill="#5E6A7E">Visites mensuelles</text>
-<rect x="30" y="46" width="13.1" height="26" rx="4" fill="#C9D9EE"/><text x="51.1" y="64" font-size="12" fill="#16192A">20 000</text>
-<rect x="30" y="80" width="360" height="26" rx="4" fill="#376DAE"/><text x="380" y="98" font-size="12" fill="#fff" text-anchor="end" font-weight="600">550 000  ×30</text>
-<text x="30" y="148" font-size="11" fill="#5E6A7E">Taux de conversion</text>
-<rect x="30" y="160" width="163.6" height="26" rx="4" fill="#376DAE"/><text x="201.6" y="178" font-size="12" fill="#16192A" font-weight="600">5 % sur le site</text>
-<rect x="30" y="194" width="98.2" height="26" rx="4" fill="#C9D9EE"/><text x="136.2" y="212" font-size="12" fill="#16192A">3 % en moyenne sur le marché</text>
-</svg></div><div class="corps"><span class="tag">EXCEL · KPI · E-COMMERCE</span><h3>Repositionnement d'un e-commerce : mesure de l'impact</h3><p>Mesuré l'impact d'un repositionnement : trafic multiplié par 30 et conversion à 5&nbsp;% contre 3&nbsp;% pour le marché, avec une double stratégie présentée à la direction.</p><span class="fl">Voir sur GitHub →</span></div></a>
+    <a class="petit rv" href="https://github.com/Heltondsm/dbt-demographics-pipeline"><div class="vignette"><img loading="lazy" decoding="async" src="img/ap-dbt-fr.jpg" alt="Pipeline dbt et nombre d'apprenants pour 10 000 habitants par région"></div><div class="corps"><span class="tag">SQL · DBT · SNOWFLAKE</span><h3>Pipeline SQL sous dbt : le profil des apprenants</h3><p>Montré que l'Île-de-France est 2,3 fois mieux représentée que le reste du pays, en croisant 4&nbsp;647 inscriptions avec l'INSEE, contrôlé par 26 tests.</p><span class="fl">Voir sur GitHub →</span></div></a>
+    <a class="petit rv d1" href="https://github.com/Heltondsm/analyse-streaming-musical"><div class="vignette"><img loading="lazy" decoding="async" src="img/st-rythmes2.jpg" alt="Présence de la Pop par jour, par mois et par année"></div><div class="corps"><span class="tag">PYTHON · STATISTIQUES · PRÉVISION</span><h3>Choisir quand sortir un titre musical</h3><p>Trouvé les meilleures périodes de sortie, décembre en tête et vendredi à éviter, sur 9,8 millions de lignes de classements.</p><span class="fl">Voir sur GitHub →</span></div></a>
+    <a class="petit rv d2" href="https://github.com/Heltondsm/python-detection-faux-billets"><div class="vignette"><img loading="lazy" decoding="async" width="960" height="600" src="img/ap-billets.jpg" alt="Dimensions des vrais et des faux billets : marges et longueur nettement différentes"></div><div class="corps"><span class="tag">PYTHON · MACHINE LEARNING · QUALITÉ DES DONNÉES</span><h3>Détecter les faux billets à partir de leurs dimensions</h3><p>Fiabilisé 1 500 billets (37 valeurs manquantes estimées, valeurs extrêmes gardées car ce sont surtout des faux), puis comparé 4 modèles : la régression logistique détecte 98 faux sur 100 sans bloquer aucun vrai billet.</p><span class="fl">Voir sur GitHub →</span></div></a>
+    <a class="petit rv" href="https://github.com/Heltondsm/powerbi-aide-decision-eau-potable"><div class="vignette"><img loading="lazy" decoding="async" width="960" height="600" src="img/ap-eau.jpg" alt="Tableau de bord Power BI : carte mondiale de l'accès à l'eau"></div><div class="corps"><span class="tag">POWER BI · AIDE À LA DÉCISION</span><h3>Cibler les investissements d'une ONG de l'eau</h3><p>Permis à une ONG de choisir un pays par domaine d'intervention, grâce à un tableau de bord Power BI avec un paramètre de risque politique.</p><span class="fl">Voir sur GitHub →</span></div></a>
+    <a class="petit rv d1" href="https://github.com/Heltondsm/python-etude-marche-clustering-pays"><div class="vignette"><img loading="lazy" decoding="async" width="960" height="600" src="img/ap-clustering.jpg" alt="Classification des 170 pays en 4 familles (dendrogramme de Ward)"></div><div class="corps"><span class="tag">PYTHON · ACP · CLUSTERING</span><h3>Choisir les pays où exporter de la volaille bio</h3><p>Ramené 170 pays à 3 marchés prioritaires, le Royaume&#8209;Uni, les Pays&#8209;Bas et l’Allemagne, par ACP, CAH et k-means, présentés à un comité de direction.</p><span class="fl">Voir sur GitHub →</span></div></a>
+    <a class="petit rv d2" href="https://github.com/Heltondsm/sql-assurances-habitation"><div class="vignette"><img loading="lazy" decoding="async" width="960" height="600" src="img/ap-sql.jpg" alt="Requête SQL et résultat : 36,40 € par mois à Paris contre 16,10 € ailleurs"></div><div class="corps"><span class="tag">SQL · MODÉLISATION</span><h3>Facteurs de tarification en assurance habitation</h3><p>Expliqué une cotisation 2,3 fois plus élevée à Paris pour un logement plus petit, en interrogeant en SQL une base de 30&nbsp;326 contrats.</p><span class="fl">Voir sur GitHub →</span></div></a>
+    <a class="petit rv" href="https://github.com/Heltondsm/ecommerce-sales-analysis-sarima"><div class="vignette"><img loading="lazy" decoding="async" width="960" height="600" src="img/ap-sarima.jpg" alt="Décomposition des ventes : tendance, saison et résidus"></div><div class="corps"><span class="tag">PYTHON · SÉRIES TEMPORELLES</span><h3>Prévision des ventes d'un e-commerce</h3><p>Préparé la prévision des ventes sur quatre ans d'historique, avec un modèle SARIMA choisi parmi 64 combinaisons.</p><span class="fl">Voir sur GitHub →</span></div></a>
+    <a class="petit rv d1" href="https://github.com/Heltondsm/etude-sante-publique-fao"><div class="vignette"><img loading="lazy" decoding="async" width="960" height="600" src="img/ap-fao.jpg" alt="Utilisation des céréales en 2017 : 42,9 % pour l'alimentation humaine, 36,1 % pour les animaux"></div><div class="corps"><span class="tag">PYTHON · SANTÉ PUBLIQUE</span><h3>Sous-nutrition mondiale : un enjeu de répartition</h3><p>Montré que la faim est un problème de répartition : 528 millions de personnes sous-alimentées alors que la production couvre 94,3&nbsp;% des besoins.</p><span class="fl">Voir sur GitHub →</span></div></a>
+    <a class="petit rv d2" href="https://github.com/Heltondsm/analyse-ventes-ecommerce"><div class="vignette"><img loading="lazy" decoding="async" width="960" height="600" src="img/ap-ecommerce.jpg" alt="Visites du site multipliées par 30 en un an"></div><div class="corps"><span class="tag">EXCEL · KPI · E-COMMERCE</span><h3>Repositionnement d'un e-commerce : mesure de l'impact</h3><p>Mesuré l'impact d'un repositionnement : trafic multiplié par 30 et conversion à 5&nbsp;% contre 3&nbsp;% pour le marché, avec une double stratégie présentée à la direction.</p><span class="fl">Voir sur GitHub →</span></div></a>
       </div>
 </section>
 
@@ -808,6 +784,18 @@ n.querySelector('.haut').addEventListener('click',()=>window.scrollTo({top:0,beh
 const maj=()=>{n.classList.toggle('vu',window.scrollY>window.innerHeight*.6);let k=-1;S.forEach((x,i)=>{if(x.getBoundingClientRect().top<window.innerHeight*.4)k=i;});
 L.forEach((a,i)=>a.classList.toggle('actif',i===k));if(k>=0){const a=L[k],box=a.parentNode;box.scrollTo({left:a.offsetLeft-box.clientWidth/2+a.clientWidth/2,behavior:'smooth'});}};
 let t=null;window.addEventListener('scroll',()=>{if(t)return;t=requestAnimationFrame(()=>{maj();t=null;});},{passive:true});maj();})();
+</script>
+<dialog id="zoom"><img alt=""><div class="bas"><button class="av" aria-label="Image précédente">←</button><p></p><button class="ap" aria-label="Image suivante">→</button><button class="fe">Fermer</button></div></dialog>
+<script>
+(()=>{const d=document.getElementById('zoom'),im=d.querySelector('img'),tx=d.querySelector('p');let L=[],k=0;
+const va=n=>{k=(n+L.length)%L.length;im.src=L[k].currentSrc||L[k].src;im.alt=L[k].alt;tx.textContent=L[k].dataset.legende||L[k].alt;};
+document.querySelectorAll('.ecran').forEach(e=>{const l=[...e.querySelectorAll('img')];if(!l.length)return;
+e.tabIndex=0;e.setAttribute('role','button');e.setAttribute('aria-label','Agrandir');const s=document.createElement('span');s.className='loupe';s.textContent='⤢';e.appendChild(s);
+const o=()=>{L=l;d.querySelectorAll('.av,.ap').forEach(b=>b.hidden=l.length<2);va(Math.max(0,l.findIndex(x=>x.classList.contains('actif'))));d.showModal();};
+e.addEventListener('click',o);e.addEventListener('keydown',v=>{if(v.key==='Enter'||v.key===' '){v.preventDefault();o();}});});
+d.querySelector('.av').onclick=()=>va(k-1);d.querySelector('.ap').onclick=()=>va(k+1);d.querySelector('.fe').onclick=()=>d.close();
+d.addEventListener('click',v=>{if(v.target===d)d.close();});
+d.addEventListener('keydown',v=>{if(L.length>1&&v.key==='ArrowLeft')va(k-1);if(L.length>1&&v.key==='ArrowRight')va(k+1);});})();
 </script>
 </body>
 </html>
